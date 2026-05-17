@@ -15,12 +15,12 @@ public class MusicManagerScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (gameOverScreen.activeInHierarchy)
-        {
-            if (!musicSource.isPlaying)
-            {
-                musicSource.PlayOneShot(gameOverSound);
-            }
-        }
+        //if (gameOverScreen.activeInHierarchy)
+        //{
+        //    if (!musicSource.isPlaying)
+        //    {
+        //        musicSource.PlayOneShot(gameOverSound);
+        //    }
+        //}
     }
 }
