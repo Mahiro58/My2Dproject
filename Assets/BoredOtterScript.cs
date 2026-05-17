@@ -33,7 +33,6 @@ public class BoredOtterScript : MonoBehaviour
         {
             logic.GameOver();
             otterIsAlive = false;
-            audioSource.PlayOneShot(gameOverSound);
         }
 
     }

@@ -1235,6 +1235,9 @@ MonoBehaviour:
   logic: {fileID: 0}
   otterIsAlive: 1
   jumpSound: {fileID: 8300000, guid: 4d60a84f34e8d48309cd3fb190e66a8e, type: 3}
+  gameOverSound: {fileID: 8300000, guid: de3d875ad25864e0a8372a0105432575, type: 3}
+  topLimit: 8.5
+  bottomLimit: -8.5
 --- !u!58 &1761489621
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -1537,6 +1540,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 48e3f893c92e4634280eaf75011114ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  gameOverSound: {fileID: 8300000, guid: de3d875ad25864e0a8372a0105432575, type: 3}
+  gameOverScreen: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
